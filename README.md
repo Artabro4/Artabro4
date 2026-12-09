@@ -1,6 +1,6 @@
-# Hi, I'm Antón Doporto 👋
+# Hi, I'm Antón Doporto 
 
-Computer Engineering student at **Universidade de Vigo**, based in **A Coruña, Spain**.
+Computer Engineering student at **Universidade de Vigo**, based in **Vigo, Spain**.
 I build web apps, AI tools and automations for real businesses — and use them myself.
 
 - 🔭 Currently building: AI-powered tools with Next.js, Supabase and LLM APIs
